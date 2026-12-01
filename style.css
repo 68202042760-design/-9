@@ -1,0 +1,320 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5ef;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #263d2b;
+    color: white;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #d5b98c;
+}
+
+.hero {
+    min-height: 600px;
+    background: linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("hero-camping.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #d1a66a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #b98b4f;
+}
+
+.products {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.products h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    margin: 15px 0;
+}
+
+.product-card p {
+    color: #56734c;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    border: none;
+    background: #263d2b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.product-card button:hover {
+    background: #45664a;
+}
+
+footer {
+    background: #263d2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #d5b98c;
+    text-decoration: none;
+}
+
+.admin-view {
+    min-height: calc(100vh - 78px);
+    padding: 50px 7%;
+    background: #f5f5ef;
+}
+
+.admin-card {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+.admin-card h1 {
+    margin-bottom: 20px;
+    color: #263d2b;
+}
+
+.admin-notice {
+    margin-bottom: 24px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: #fff4dc;
+    color: #674d1f;
+    line-height: 1.5;
+}
+
+.admin-card label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: bold;
+}
+
+.admin-card input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #c9cfc8;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.admin-card input[type="file"] {
+    padding: 8px;
+}
+
+.admin-help {
+    display: block;
+    margin-top: 7px;
+    color: #647064;
+    line-height: 1.5;
+}
+
+.admin-card input[type="file"]::file-selector-button {
+    margin-right: 10px;
+    padding: 7px 12px;
+    border: 0;
+    border-radius: 5px;
+    background: #e8eee7;
+    color: #263d2b;
+    cursor: pointer;
+}
+
+.admin-card button {
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 16px;
+    background: #263d2b;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+#admin-login button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.admin-card button:hover {
+    filter: brightness(1.12);
+}
+
+.admin-heading,
+.admin-form-actions,
+.admin-row-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-heading {
+    justify-content: space-between;
+}
+
+.admin-heading h1 {
+    margin-bottom: 0;
+}
+
+.admin-card .secondary-button {
+    background: #647064;
+}
+
+.admin-card .danger-button {
+    background: #a53d32;
+}
+
+.product-form {
+    margin-top: 26px;
+    padding-top: 20px;
+    border-top: 1px solid #e3e7e1;
+}
+
+.admin-form-actions {
+    margin-top: 18px;
+}
+
+.admin-message {
+    min-height: 1.4em;
+    margin-top: 12px;
+    color: #8c3c2f;
+}
+
+.admin-product-list {
+    margin-top: 14px;
+}
+
+.admin-product-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-top: 1px solid #e3e7e1;
+}
+
+.admin-product-row p {
+    margin-top: 5px;
+    color: #56734c;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .admin-view {
+        padding: 28px 5%;
+    }
+
+    .admin-card {
+        padding: 22px;
+    }
+
+    .admin-product-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

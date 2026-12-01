@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camping Outdoor | ร้านอุปกรณ์แคมป์ปิ้ง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🏕️ CAMPING OUTDOOR</div>
+
+        <nav>
+            <a href="#">หน้าแรก</a>
+            <a href="#products">สินค้า</a>
+            <a href="#about">เกี่ยวกับเรา</a>
+            <a href="#admin">แอดมิน</a>
+        </nav>
+
+        <div class="cart">
+            🛒 ตะกร้า <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div id="storefront">
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ออกไปค้นพบธรรมชาติ</h1>
+            <p>อุปกรณ์แคมป์ปิ้งพร้อมสำหรับทุกการผจญภัย</p>
+            <a href="#products" class="btn">เลือกซื้อสินค้า</a>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2>สินค้าแนะนำ</h2>
+        <p>อุปกรณ์คู่ใจสำหรับนักเดินทาง</p>
+
+        <div class="product-container" id="product-container"></div>
+    </section>
+
+    <footer id="about">
+        <p>© 2026 CAMPING OUTDOOR | ร้านอุปกรณ์แคมป์ปิ้ง</p>
+        <a href="#admin">จัดการสินค้า</a>
+    </footer>
+    </div>
+
+    <section id="admin-view" class="admin-view" hidden>
+        <div class="admin-card">
+            <form id="admin-login">
+                <h1>เข้าสู่ระบบแอดมิน</h1>
+                <p class="admin-notice">โหมดทดลอง: การล็อกอินนี้ทำงานในเบราว์เซอร์เท่านั้น ไม่เหมาะกับข้อมูลจริง</p>
+                <label for="admin-password">รหัสผ่าน</label>
+                <input id="admin-password" type="password" autocomplete="current-password" required>
+                <button type="submit">เข้าสู่ระบบ</button>
+                <p id="login-message" class="admin-message" aria-live="polite"></p>
+            </form>
+
+            <div id="admin-panel" hidden>
+                <div class="admin-heading">
+                    <h1>จัดการสินค้า</h1>
+                    <button id="export-catalog" class="secondary-button" type="button">ส่งออกสำหรับ GitHub</button>
+                    <button id="admin-logout" class="secondary-button" type="button">ออกจากระบบ</button>
+                </div>
+                <small class="admin-help">หลังแก้สินค้า ให้ส่งออกไฟล์ catalog.js แล้วอัปโหลดทับไฟล์เดิมใน GitHub เพื่ออัปเดตหน้าเว็บ</small>
+                <p id="export-message" class="admin-message" aria-live="polite"></p>
+                <form id="product-form" class="product-form">
+                    <input id="product-id" type="hidden">
+                    <label for="product-name">ชื่อสินค้า</label>
+                    <input id="product-name" type="text" maxlength="100" required>
+                    <label for="product-price">ราคา (บาท)</label>
+                    <input id="product-price" type="number" min="0" step="1" required>
+                    <label for="product-image">รูปภาพสินค้า (เลือกไฟล์ใหม่เมื่อต้องการเปลี่ยนรูป)</label>
+                    <input id="product-image" type="file" accept="image/*">
+                    <small class="admin-help">รูปที่เลือกจะเปลี่ยนบนหน้าร้านและบันทึกไว้ในเบราว์เซอร์นี้ (ไม่เกิน 10 MB)</small>
+                    <div class="admin-form-actions">
+                        <button id="save-product" type="submit">เพิ่มสินค้า</button>
+                        <button id="cancel-edit" class="secondary-button" type="button" hidden>ยกเลิกแก้ไข</button>
+                    </div>
+                    <p id="product-message" class="admin-message" aria-live="polite"></p>
+                </form>
+                <div id="admin-product-list" class="admin-product-list"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="catalog.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
